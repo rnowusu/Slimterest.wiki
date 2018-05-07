@@ -1,6 +1,7 @@
 MVP List
 
 Finterest or Slimterest
+
 	•	1. Hosting on Heroku (first day)
 
 	•	2. New account creation, login, and guest/demo login (2 days)
