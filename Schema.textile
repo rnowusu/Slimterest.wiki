@@ -1,0 +1,14 @@
+DataBase Schema
+User
+Has an id, email, a username, a password_digest, picture_url
+has many followers, boards, pins through boards
+Belongs to following?
+
+Board
+Has a name, secret status, userId
+Has many pins (add dependent destroy)
+Belongs to user
+
+Pin
+Has a name, picture/picture_src, website_url for pin links, description, category, board_id
+Belongs to board, user through board
